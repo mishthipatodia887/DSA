@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace std;
+
+class Hero {
+
+      public:
+      int health;
+      char level;
+};
+
+int main() {
+    //Creation of object
+    Hero Ravi;
+    cout << "health is: " << ramesh.health << endl;
+    cout << "level is: " << ramesh.level << endl;
+
+    return 0;
+}
