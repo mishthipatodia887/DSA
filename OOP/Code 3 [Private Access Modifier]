@@ -1,0 +1,46 @@
+#include<iostream>
+using namespace std;
+
+class Hero {
+
+      //properties
+      private:
+      int health;
+
+      public:
+      char level;
+
+      void print(){
+           cout << level << endl;
+      }
+
+      int getHealth() {
+          return health;
+      }
+
+      int getLevel() {
+          return level;
+      }
+
+      int setHealth(int h) {
+          health = h;
+      }
+
+      int setLevel(char ch) {
+          level = ch;
+      }
+};
+
+int main() {
+    //creation of object
+    Hero ravi;
+    cout << "Ravi health is " << ramesh.getHealth() << endl;
+    //use setter
+    ravi.setHealth(70);
+    ravi..level = 'A';
+
+    cout << "health is: " << ravi.getHealth() << endl;
+    cout << "level is: " << ravi.level << endl;
+
+    return 0;
+}
