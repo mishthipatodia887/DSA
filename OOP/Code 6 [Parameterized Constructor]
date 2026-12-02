@@ -1,0 +1,57 @@
+#include<iostream>
+using namespace std;
+
+class Hero {
+
+      //properties
+      private:
+      int health;
+
+      public:
+      char level;
+
+      //Parameterized Constructor
+      Hero(int health) {
+           this -> health = health;
+      }
+      //multiple parameters
+      Hero(int health, char level) {
+           this -> level = level;
+           this -> health = health;
+      }
+
+      void print(){
+           cout << level << endl;
+      }
+
+      int getHealth() {
+          return health;
+      }
+
+      int getLevel() {
+          return level;
+      }
+
+      int setHealth(int h) {
+          health = h;
+      }
+
+      int setLevel(char ch) {
+          level = ch;
+      }
+};
+
+int main() {
+    //object created statically
+    Hero Ravi(10);
+    ramesh.print();
+
+    //dynamically
+    Hero *h = new Hero(11);
+    h -> print();
+
+    Hero temp(22, 'B');
+    temp.print();
+
+    return 0;
+}
