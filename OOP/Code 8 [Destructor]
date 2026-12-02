@@ -1,0 +1,45 @@
+#include<iostream>
+using namespace std;
+
+class Hero {
+
+      //properties
+      private:
+      int health;
+
+      public:
+      char level;
+
+      int getHealth() {
+          return health;
+      }
+
+      int getLevel() {
+          return level;
+      }
+
+      int setHealth(int h) {
+          health = h;
+      }
+
+      int setLevel(char ch) {
+          level = ch;
+      }
+
+      //Destructor
+      ~Hero() {
+            cout << "Destructor called" << endl;
+       }
+};
+
+int main() {
+    //Static
+    Hero a;
+
+    //Dynamic
+    Hero *b = bew Hero();
+    //manually destructor called
+    delete b;
+
+    return 0;
+}
