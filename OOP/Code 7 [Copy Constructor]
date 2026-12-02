@@ -1,0 +1,51 @@
+#include<iostream>
+using namespace std;
+
+class Hero {
+
+      //properties
+      private:
+      int health;
+
+      public:
+      char level;
+
+      //Copy Constructor
+      Hero(Hero& temp) {
+           cout << "Copy Constructor called" << endl;
+           this -> health = temp.health;
+           this -> level = temp.level;
+      }
+
+      void print(){
+           cout <<"health " << this->health << endl;
+           cout <<"level "<< this->level << endl;
+      }
+
+      int getHealth() {
+          return health;
+      }
+
+      int getLevel() {
+          return level;
+      }
+
+      int setHealth(int h) {
+          health = h;
+      }
+
+      int setLevel(char ch) {
+          level = ch;
+      }
+};
+
+int main() {
+    Hero S(70, 'C');
+    S.print();
+
+    //Copy Constructor
+    Hero R(S);
+    R.print();
+
+    return 0;
+}
