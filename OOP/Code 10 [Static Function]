@@ -1,0 +1,43 @@
+#include<iostream>
+using namespace std;
+
+class Hero {
+
+      //properties
+      private:
+      int health;
+
+      public:
+      char *name;
+      char level;
+      static int timeToComplete;
+
+      int getHealth() {
+          return health;
+      }
+
+      int getLevel() {
+          return level;
+      }
+
+      int setHealth(int h) {
+          health = h;
+      }
+
+      int setLevel(char ch) {
+          level = ch;
+      }
+
+      static int random() {
+            return timeToComplete;
+      }
+
+};
+
+int Hero::timeToComplete = 5;
+
+int main() {
+    cout << Hero::random() << endl;
+
+    return 0;
+}
